@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**muhammedalisirdari/muhammedalisirdari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Gerilir zorlu bir yay<br>
+> Oku fırlatmak için;<br>
+> Gece gökte doğar ay<br>
+> Yükselip batmak için.<br>
+> Mecnûn inler, kanını<br>
+> Leylâ’ya katmak için.<br>
+> Cilve yapar sevgili<br>
+> Gönül kanatmak için.<br>
+> Şair neden gam çeker?<br>
+> Şiir yaratmak için.<br>
+> Dağda niçin bağrılır?<br>
+> Feleğe çatmak için.<br>
+> Açılır tatlı güller<br>
+> Arılar tatmak için.<br>
+> Göğse çiçek takılır<br>
+> Solunca atmak için.<br>
+> Tanrı kızlar yaratmış<br>
+> Erlere satmak için.<br>
+> İnsan büyür beşikte<br>
+> Mezarda yatmak için.<br>
+> Ve…<br>
+> **Kahramanlar can verir**<br>
+> **Yurdu yaşatmak için…**
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
